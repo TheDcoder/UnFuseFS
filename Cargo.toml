@@ -1,9 +1,12 @@
 [package]
 name = "unfusefs"
 description = "Split a file into chunks in a virtual filesystem"
+keywords = ["fuse", "split", "chunks", "fuser", "memory-mapping"]
+categories = ["filesystem", "memory-management"]
 version = "0.1.0"
 edition = "2024"
 license = "GPL-3.0-or-later"
+repository = "https://github.com/TheDcoder/UnFuseFS"
 
 [dependencies]
 anyhow = "1.0.100"
